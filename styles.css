@@ -1,0 +1,21 @@
+h1 {
+    text-align: center;
+}
+
+.cookie-message {
+    display: none;
+    background-color: #007BFF;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.cookie-message button {
+    margin-left: 10px;
+    padding: 5px 10px;
+    color: #007BFF;
+    border: 0;
+    border-radius: 25px;
+    background-color: white;
+    cursor: pointer;
+}
